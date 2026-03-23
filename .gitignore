@@ -1,0 +1,15 @@
+Projects/Android/build/
+Projects/Android/.cxx/
+Projects/Android/.gradle/
+Projects/Android/local.properties
+*.spv
+logs/
+models/
+
+# Images
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff

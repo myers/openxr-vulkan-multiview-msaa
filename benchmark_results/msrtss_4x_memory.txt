@@ -1,0 +1,3 @@
+VmPeak:	 8286200 kB
+VmSize:	 8223352 kB
+VmRSS:	  198384 kB

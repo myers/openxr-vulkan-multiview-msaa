@@ -1,0 +1,6 @@
+Tracing for 0.1 seconds...
+Process com.meta.xr.msrtss has 4 surface executions
+Surface 0    | 2064x2208 | color 32bit, depth 32bit, stencil 0 bit, MSAA 1, Mode: 1 (HwBinning) | 28  576x320 bins ( 28  rendered) | 15.18 ms | 147 stages : Binning : 10.567ms Render : 1.835ms StoreColor : 0.418ms Preempt : 1.906ms StoreDepthStencil : 0.123ms
+Surface 1    | 2064x2208 | color 32bit, depth 32bit, stencil 0 bit, MSAA 1, Mode: 1 (HwBinning) | 28  576x320 bins ( 28  rendered) | 15.18 ms | 147 stages : Binning : 10.574ms Render : 1.827ms StoreColor : 0.419ms Preempt : 1.906ms StoreDepthStencil : 0.12ms
+Surface 2    | 2064x2208 | color 32bit, depth 32bit, stencil 0 bit, MSAA 1, Mode: 1 (HwBinning) | 28  576x320 bins ( 28  rendered) | 15.16 ms | 147 stages : Binning : 10.566ms Render : 1.835ms StoreColor : 0.411ms Preempt : 1.889ms StoreDepthStencil : 0.126ms
+Surface 3    | 2064x2208 | color 32bit, depth 32bit, stencil 0 bit, MSAA 1, Mode: 1 (HwBinning) | 28  576x320 bins ( 28  rendered) | 15.18 ms | 147 stages : Binning : 10.569ms Render : 1.838ms StoreColor : 0.415ms Preempt : 1.899ms StoreDepthStencil : 0.123ms

@@ -1,0 +1,98 @@
+GPU % Utilization                          :          59.108
+% Shaders Busy                             :          43.459
+% Time Shading Fragments                   :          61.528
+Read Total (Bytes/sec)                     : 13445269504.000
+Write Total (Bytes/sec)                    :  1939497344.000
+GPU Frequency                              :   545000000.000
+
+GPU % Utilization                          :          59.331
+% Shaders Busy                             :          43.510
+% Time Shading Fragments                   :          61.434
+Read Total (Bytes/sec)                     : 13522177024.000
+Write Total (Bytes/sec)                    :  1940180352.000
+GPU Frequency                              :   545000000.000
+
+GPU % Utilization                          :          59.262
+% Shaders Busy                             :          43.505
+% Time Shading Fragments                   :          61.379
+Read Total (Bytes/sec)                     : 13526754304.000
+Write Total (Bytes/sec)                    :  1939169536.000
+GPU Frequency                              :   545000000.000
+
+GPU % Utilization                          :          59.325
+% Shaders Busy                             :          43.604
+% Time Shading Fragments                   :          61.373
+Read Total (Bytes/sec)                     : 13532902400.000
+Write Total (Bytes/sec)                    :  1937891840.000
+GPU Frequency                              :   545000000.000
+
+GPU % Utilization                          :          59.328
+% Shaders Busy                             :          43.523
+% Time Shading Fragments                   :          61.376
+Read Total (Bytes/sec)                     : 13545090048.000
+Write Total (Bytes/sec)                    :  1937952896.000
+GPU Frequency                              :   545000000.000
+
+GPU % Utilization                          :          59.216
+% Shaders Busy                             :          43.601
+% Time Shading Fragments                   :          61.622
+Read Total (Bytes/sec)                     : 13441367040.000
+Write Total (Bytes/sec)                    :  1948878080.000
+GPU Frequency                              :   545000000.000
+
+GPU % Utilization                          :          59.217
+% Shaders Busy                             :          43.838
+% Time Shading Fragments                   :          62.033
+Read Total (Bytes/sec)                     : 13434954752.000
+Write Total (Bytes/sec)                    :  1963619456.000
+GPU Frequency                              :   545000000.000
+
+GPU % Utilization                          :          59.219
+% Shaders Busy                             :          43.434
+% Time Shading Fragments                   :          61.528
+Read Total (Bytes/sec)                     : 13448355840.000
+Write Total (Bytes/sec)                    :  1953511552.000
+GPU Frequency                              :   545000000.000
+
+GPU % Utilization                          :          59.385
+% Shaders Busy                             :          43.511
+% Time Shading Fragments                   :          61.325
+Read Total (Bytes/sec)                     : 13554888704.000
+Write Total (Bytes/sec)                    :  1935545856.000
+GPU Frequency                              :   545000000.000
+
+GPU % Utilization                          :          59.451
+% Shaders Busy                             :          43.621
+% Time Shading Fragments                   :          61.309
+Read Total (Bytes/sec)                     : 13586421760.000
+Write Total (Bytes/sec)                    :  1934340736.000
+GPU Frequency                              :   545000000.000
+
+GPU % Utilization                          :          59.400
+% Shaders Busy                             :          43.640
+% Time Shading Fragments                   :          61.302
+Read Total (Bytes/sec)                     : 13572251648.000
+Write Total (Bytes/sec)                    :  1934081792.000
+GPU Frequency                              :   545000000.000
+
+GPU % Utilization                          :          59.450
+% Shaders Busy                             :          43.787
+% Time Shading Fragments                   :          61.438
+Read Total (Bytes/sec)                     : 13559415808.000
+Write Total (Bytes/sec)                    :  1937348352.000
+GPU Frequency                              :   545000000.000
+
+GPU % Utilization                          :          59.031
+% Shaders Busy                             :          43.569
+% Time Shading Fragments                   :          61.550
+Read Total (Bytes/sec)                     : 13434877952.000
+Write Total (Bytes/sec)                    :  1934517120.000
+GPU Frequency                              :   545000000.000
+
+GPU % Utilization                          :          59.059
+% Shaders Busy                             :          43.598
+% Time Shading Fragments                   :          61.518
+Read Total (Bytes/sec)                     : 13440442368.000
+Write Total (Bytes/sec)                    :  1935076480.000
+GPU Frequency                              :   545000000.000
+

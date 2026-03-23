@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.meta.xr.msrtss"
+    android:versionCode="1"
+    android:versionName="1.0"
+    android:installLocation="auto"
+    >
+  <!-- Vulkan 1.1+ required -->
+  <uses-feature
+      android:name="android.hardware.vulkan.level"
+      android:version="1"
+      android:required="true"
+      />
+  <uses-feature
+      android:name="android.hardware.vr.headtracking"
+      android:required="true"
+      />
+  <application
+      android:allowBackup="false"
+      android:label="@string/app_name"
+      >
+    <meta-data
+        android:name="com.oculus.supportedDevices"
+        android:value="all"
+        />
+    <activity
+        android:name="com.meta.xr.msrtss.MainActivity"
+        android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"
+        android:label="@string/app_name"
+        android:launchMode="singleTask"
+        android:screenOrientation="landscape"
+        android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|uiMode"
+        android:exported="true"
+        >
+      <meta-data
+          android:name="android.app.lib_name"
+          android:value="vulkan_multiview_msaa"
+          />
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="org.khronos.openxr.intent.category.IMMERSIVE_HMD" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+  </application>
+</manifest>
